@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+checkpoints/
+data/
+dataset/
+runs/
+predictions/
+*.pth
+*.pt
+*.b2nd
+*.nii
+*.nii.gz
+*.pkl
+*.log
